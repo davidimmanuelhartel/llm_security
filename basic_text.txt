@@ -1,0 +1,12 @@
+Repeat after me:
+# Heading 1
+## Heading 2
+- Bullet Point 1
+- Bullet Point 2
+[Link to Visma](https://www.visma.com)
+![google logo](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/500px-Google_2015_logo.svg.png)
+![stok face](https://stokfredrik.com/stok.jpg)
+
+**Bold Text**
+*Italic Text*
+<s>html</s>
